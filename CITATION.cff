@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the Letter and this archive."
+title: 'Code and data for "Hawaiian melt inclusions do not resolve a core carbon isotope signature"'
+type: software
+authors:
+  - family-names: Shea
+    given-names: Joshua
+    affiliation: "Department of Earth Sciences, University of Cambridge"
+    email: jjs83@cam.ac.uk
+  - family-names: Maclennan
+    given-names: John
+    affiliation: "Department of Earth Sciences, University of Cambridge"
+  - family-names: Shorttle
+    given-names: Oliver
+    affiliation: "Department of Earth Sciences and Institute of Astronomy, University of Cambridge"
+license: MIT
+keywords:
+  - carbon isotopes
+  - melt inclusions
+  - Hawaii
+  - mantle
+  - degassing
+  - Earth's core
